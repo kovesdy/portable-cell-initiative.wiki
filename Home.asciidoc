@@ -1,0 +1,5 @@
+Welcome to the Portable Cell Initiative wiki!
+
+Our aim is to spread knowledge about radio engineering and cellular networks while documenting our process to allow others to build upon our solution.
+
+Pages:
