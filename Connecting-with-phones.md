@@ -15,7 +15,7 @@ Please note that this feature is disabled on locked phones. However, roaming is 
 * YateBTS or the configured shortname
 
 ### Android
-![Android Installation instructions]https://github.com/Ironarcher/portable-cell-initiative/raw/master/wiki2.png)
+![Android Installation instructions](https://github.com/Ironarcher/portable-cell-initiative/raw/master/wiki2.png)
 
 1. Open "Settings"
 2. Under Wireless (Networks) or "Connections", select "More"
