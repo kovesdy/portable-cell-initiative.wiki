@@ -15,7 +15,7 @@ Please note that this feature is disabled on locked phones. However, roaming is 
 * YateBTS or the configured shortname
 
 ### Android
-![Android Installation instructions](https://ibb.co/bMOmXJ)
+![Android Installation instructions](https://preview.ibb.co/ccph6d/wiki1.png)
 
 1. Open "Settings"
 2. Under Wireless (Networks) or "Connections", select "More"
@@ -24,7 +24,7 @@ Please note that this feature is disabled on locked phones. However, roaming is 
 5. Select Network Operators and wait for the search to complete (may take up to 1-2 minutes). If the search does not start press "Search Networks"
 
 ### iOS
-![iOS Installation instructions](https://ibb.co/fzkN6d)
+![iOS Installation instructions](https://preview.ibb.co/he4tCJ/wiki1.png)
 
 1. Open "Settings"
 2. Select "Carrier"
